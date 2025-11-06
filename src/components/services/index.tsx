@@ -1,5 +1,5 @@
 import { motion } from "framer-motion";
-import { Camera, Video, Image, Film, Users, Clock } from "lucide-react";
+import { Camera, Video, Image, Film, Users, Clock, Heart, Baby } from "lucide-react";
 import { useState, useEffect } from "react";
 
 export default function Services() {
@@ -81,6 +81,45 @@ export default function Services() {
         "Express Options",
       ],
       gradient: "linear-gradient(to bottom right, #ef4444, #ec4899)",
+    },
+    {
+      icon: Camera,
+      title: "Product Shoot",
+      description:
+        "Professional product photography that highlights every detail, perfect for brands and businesses.",
+      features: [
+        "Multiple Lighting Setups",
+        "White & Lifestyle Backgrounds",
+        "High-Resolution Retouching",
+        "Next-Day Delivery Options",
+      ],
+      gradient: "linear-gradient(to bottom right, #3b82f6, #06b6d4)",
+    },
+    {
+      icon: Heart,
+      title: "Maternity Shoot",
+      description:
+        "Celebrate your motherhood journey with elegant, timeless maternity portraits shot with care.",
+      features: [
+        "Outdoor & Indoor Options",
+        "Professional Makeup Support",
+        "Customized Theme Setup",
+        "Soft Edits & Skin Retouching",
+      ],
+      gradient: "linear-gradient(to bottom right, #ec4899, #f472b6)",
+    },
+    {
+      icon: Baby,
+      title: "Baby Shoot",
+      description:
+        "Capture your baby’s cutest milestones with adorable, themed photoshoots and creative setups.",
+      features: [
+        "Multiple Baby-Friendly Themes",
+        "Props & Costume Support",
+        "Family Portrait Add-on",
+        "Digital Album + Prints",
+      ],
+      gradient: "linear-gradient(to bottom right, #8b5cf6, #6366f1)",
     },
   ];
 

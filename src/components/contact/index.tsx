@@ -22,7 +22,7 @@ export function Contact({ onBookingClick }: ContactProps) {
     {
       icon: MapPin,
       title: "Studio Location",
-      details: ["Mata Vaishno Enclave, Bareilly - Nainital Rd, opp. Kudesia Underpass, Izatnagar, Bareilly, Uttar Pradesh 243122"],
+      details: ["HDFC bank ke bagal Mariahu, road, Machhali Shahar, Uttar Pradesh 222143"],
       color: "linear-gradient(to bottom right, #db2777, #ef4444)",
     },
     {
@@ -34,8 +34,8 @@ export function Contact({ onBookingClick }: ContactProps) {
   ];
 
   const socialLinks = [
-    { icon: Instagram, href: "https://www.instagram.com/mahadev_studio_photography?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw%3D%3D", label: "Instagram", followers: "50K+" },
-    { icon: Facebook, href: "https://www.facebook.com/saurabsaxena905", label: "Facebook", followers: "25K+" },
+    { icon: Instagram, href: "https://www.instagram.com/mahadev_studio_photography?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw%3D%3D", label: "Instagram" },
+    { icon: Facebook, href: "https://www.facebook.com/saurabsaxena905", label: "Facebook" },
   ];
 
   return (
@@ -334,14 +334,7 @@ export function Contact({ onBookingClick }: ContactProps) {
                             <div style={{ color: "#111827" }}>
                               {social.label}
                             </div>
-                            <div
-                              style={{
-                                color: "#6b7280",
-                                fontSize: "0.875rem",
-                              }}
-                            >
-                              {social.followers} followers
-                            </div>
+                          
                           </div>
                         </motion.a>
                       );
@@ -418,12 +411,12 @@ export function Contact({ onBookingClick }: ContactProps) {
       zIndex: 2,
     }}
   >
-    Mata Vaishno Enclave, Bareilly - Nainital Rd, opp. Kudesia Underpass, Izatnagar, Bareilly, Uttar Pradesh 243122
+   HDFC bank ke bagal Mariahu, road, Machhali Shahar, Uttar Pradesh 222143
   </p>
 
   {/* CTA Button */}
   <motion.a
-    href="https://www.google.com/maps/place/Mahadev+Studio./@28.380046,79.415339,19z/data=!4m6!3m5!1s0x39a007231c56870d:0x1cf8d86a70000000!8m2!3d28.3823914!4d79.4169376!16s%2Fg%2F11p6slsnz_?hl=en&entry=ttu&g_ep=EgoyMDI1MTAyMi4wIKXMDSoASAFQAw%3D%3D"
+    href="https://www.google.com/maps/search/Mahadev%20Studio%20Photography/@25.68614387512207,82.42144012451172,17z?hl=enD"
     target="_blank"
     rel="noopener noreferrer"
     whileHover={{ scale: 1.05 }}

@@ -205,8 +205,8 @@ export function Footer() {
               <li style={{ display: "flex", gap: "0.5rem", color: "#9ca3af" }}>
                 <MapPin size={20} style={{ color: "#f472b6", flexShrink: 0 }} />
                 <div>
-                  <div>Mata Vaishno Enclave, Bareilly - Nainital Rd, opp. Kudesia Underpass,</div>
-                  <div>Izatnagar, Bareilly, Uttar Pradesh 243122</div>
+                  <div>HDFC bank ke bagal Mariahu, road, Machhali Shahar, Uttar Pradesh 222143</div>
+                 
                 </div>
               </li>
             </ul>
