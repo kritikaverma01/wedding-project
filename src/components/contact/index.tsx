@@ -16,13 +16,13 @@ export function Contact({ onBookingClick }: ContactProps) {
     {
       icon: Mail,
       title: "Email",
-      details: ["mahadevstudio864@gmail.com", "saurabhsaxena905@gmail.com"],
+      details: ["mahadevphotographys@gmail.com"],
       color: "linear-gradient(to bottom right, #ef4444, #dc2626)",
     },
     {
       icon: MapPin,
       title: "Studio Location",
-      details: ["HDFC bank ke bagal Mariahu, road, Machhali Shahar, Uttar Pradesh 222143"],
+      details: ["Near Bank Of Baroda, Chungi Chauraha, Mariyahu Road MachhliShahar Jaunpur UP India"],
       color: "linear-gradient(to bottom right, #db2777, #ef4444)",
     },
     {
@@ -35,7 +35,7 @@ export function Contact({ onBookingClick }: ContactProps) {
 
   const socialLinks = [
     { icon: Instagram, href: "https://www.instagram.com/mahadev_studio_photography?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw%3D%3D", label: "Instagram" },
-    { icon: Facebook, href: "https://www.facebook.com/saurabsaxena905", label: "Facebook" },
+    { icon: Facebook, href: "https://www.facebook.com/mahadevstudiophotography?mibextid=wwXIfr&rdid=ZRZxwFBt3LAtL60a&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2F1RubP1hGLr%2F%3Fmibextid%3DwwXIfr#", label: "Facebook" },
   ];
 
   return (
@@ -250,7 +250,7 @@ export function Contact({ onBookingClick }: ContactProps) {
                     </p>
                     <button
   onClick={() => {
-    window.open("https://docs.google.com/forms/d/e/1FAIpQLScF7TP6y4nytPfCL-boOCnOOE__3qJ8Trmp0wg26iL66xt4Ww/viewform?usp=publish-editor");
+    window.open("https://docs.google.com/forms/d/e/1FAIpQLSf4M0iIjjrsvHnMYiu-Iy3VhuGoFyXMEoT_rVcWKQDs2O7WVQ/viewform?usp=dialog");
   }}
   style={{
     backgroundColor: "#fff",
@@ -411,7 +411,7 @@ export function Contact({ onBookingClick }: ContactProps) {
       zIndex: 2,
     }}
   >
-   HDFC bank ke bagal Mariahu, road, Machhali Shahar, Uttar Pradesh 222143
+   Near Bank Of Baroda, Chungi Chauraha, Mariyahu Road MachhliShahar Jaunpur UP India
   </p>
 
   {/* CTA Button */}
