@@ -380,7 +380,7 @@ export function HeroSection({ onBookingClick }: HeroSectionProps) {
 
       {/* WhatsApp Floating Button */}
       <motion.a
-        href="https://wa.me/+918009582467?text=Hello%20Mahadev%20Studio photograhy!%20I%27d%20like%20to%20book%20a%20session."
+        href="https://wa.me/918009582467?text=Hello%20Mahadev%20Studio photograhy!%20I%27d%20like%20to%20book%20a%20session."
         target="_blank"
         rel="noopener noreferrer"
         initial={{ scale: 0 }}
