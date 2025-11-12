@@ -314,7 +314,7 @@ export function HeroSection({ onBookingClick }: HeroSectionProps) {
             <MagneticButton strength={20}>
               <Button
                onClick={() => {
-                window.open("https://docs.google.com/forms/d/e/1FAIpQLScF7TP6y4nytPfCL-boOCnOOE__3qJ8Trmp0wg26iL66xt4Ww/viewform?usp=publish-editor");
+                window.open("https://docs.google.com/forms/d/e/1FAIpQLSf4M0iIjjrsvHnMYiu-Iy3VhuGoFyXMEoT_rVcWKQDs2O7WVQ/viewform?usp=dialog");
               }}
                 style={{
                   background: "linear-gradient(to right, #db2777, #dc2626)",
